@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project VS\\Practic_work_12_Starov\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|e:\\project vs\\practic_work_12_starov\\practic_work_12_starov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|solutionrelative:practic_work_12_starov\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|e:\\project vs\\practic_work_12_starov\\practic_work_12_starov\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|solutionrelative:practic_work_12_starov\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|e:\\project vs\\practic_work_12_starov\\practic_work_12_starov\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|solutionrelative:practic_work_12_starov\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|e:\\project vs\\practic_work_12_starov\\practic_work_12_starov\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|solutionrelative:practic_work_12_starov\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|e:\\project vs\\practic_work_12_starov\\practic_work_12_starov\\objectcounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|solutionrelative:practic_work_12_starov\\objectcounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|e:\\project vs\\practic_work_12_starov\\practic_work_12_starov\\programconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF4BA3C-341F-4D56-BE3D-5EC68D18BF6F}|Practic_work_12_Starov\\Practic_work_12_Starov.csproj|solutionrelative:practic_work_12_starov\\programconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Settings.cs",
+              "RelativeDocumentMoniker": "Practic_work_12_Starov\\Settings.cs",
+              "ToolTip": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Settings.cs",
+              "RelativeToolTip": "Practic_work_12_Starov\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T15:01:29.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cs",
+              "DocumentMoniker": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Book.cs",
+              "RelativeDocumentMoniker": "Practic_work_12_Starov\\Book.cs",
+              "ToolTip": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Book.cs",
+              "RelativeToolTip": "Practic_work_12_Starov\\Book.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:53:01.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ObjectCounter.cs",
+              "DocumentMoniker": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\ObjectCounter.cs",
+              "RelativeDocumentMoniker": "Practic_work_12_Starov\\ObjectCounter.cs",
+              "ToolTip": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\ObjectCounter.cs",
+              "RelativeToolTip": "Practic_work_12_Starov\\ObjectCounter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:49:24.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProgramConfig.cs",
+              "DocumentMoniker": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\ProgramConfig.cs",
+              "RelativeDocumentMoniker": "Practic_work_12_Starov\\ProgramConfig.cs",
+              "ToolTip": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\ProgramConfig.cs",
+              "RelativeToolTip": "Practic_work_12_Starov\\ProgramConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:45:02.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Calculator.cs",
+              "RelativeDocumentMoniker": "Practic_work_12_Starov\\Calculator.cs",
+              "ToolTip": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Calculator.cs",
+              "RelativeToolTip": "Practic_work_12_Starov\\Calculator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:34:01.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Program.cs",
+              "RelativeDocumentMoniker": "Practic_work_12_Starov\\Program.cs",
+              "ToolTip": "E:\\Project VS\\Practic_work_12_Starov\\Practic_work_12_Starov\\Program.cs",
+              "RelativeToolTip": "Practic_work_12_Starov\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T14:33:33.1Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

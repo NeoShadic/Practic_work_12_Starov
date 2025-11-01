@@ -1,0 +1,8 @@
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\obj\Debug\Practic_work_12_Starov.csproj.AssemblyReference.cache
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\obj\Debug\Practic_work_12_Starov.csproj.CoreCompileInputs.cache
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\bin\Debug\Practic_work_12_Starov.exe.config
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\bin\Debug\Practic_work_12_Starov.exe
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\bin\Debug\Practic_work_12_Starov.pdb
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\obj\Debug\Practic_work_12_Starov.exe
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\obj\Debug\Practic_work_12_Starov.pdb
+E:\Project VS\Practic_work_12_Starov\Practic_work_12_Starov\obj\Debug\Practic_work_12_Starov.exe.config
